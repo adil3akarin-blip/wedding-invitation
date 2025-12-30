@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адиль & Лейла — Свадьба 24 марта 2026</title>
+  <meta name="description" content="Приглашаем вас на нашу свадьбу! 24 марта 2026 в 16:00, Ресторан Бибигуль, Астана">
+  <meta name="keywords" content="свадьба, приглашение, Адиль, Лейла, Астана">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Адиль & Лейла — Свадьба">
+  <meta property="og:description" content="Приглашаем вас на нашу свадьбу! 24 марта 2026 в 16:00, Ресторан Бибигуль, Астана">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary">
+  <meta property="twitter:title" content="Адиль & Лейла — Свадьба">
+  <meta property="twitter:description" content="Приглашаем вас на нашу свадьбу! 24 марта 2026 в 16:00, Ресторан Бибигуль, Астана">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="/logo-icon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="top-bar-brand">
+      <svg class="koshkar-muiz" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2C8 2 6 4 6 6C6 8 8 9 8 12C8 15 5 16 5 19C5 21 7 22 9 22" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <path d="M12 2C16 2 18 4 18 6C18 8 16 9 16 12C16 15 19 16 19 19C19 21 17 22 15 22" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <circle cx="12" cy="12" r="2" fill="#d5b942"/>
+      </svg>
+      Адиль <span>&</span> Лейла
+    </div>
+    <a href="#confirmation" class="btn btn-primary btn-sm">Подтвердить участие</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <!-- Desktop версия (от 900px) -->
+      <source src="video-desktop.webm" type="video/webm" media="(min-width: 900px)">
+      <source src="video-desktop.mp4" type="video/mp4" media="(min-width: 900px)">
+      <!-- Mobile версия (до 900px) -->
+      <source src="video-mobile.webm" type="video/webm">
+      <source src="video-mobile.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="ornament-divider hero-ornament-top">
+      <svg width="200" height="40" viewBox="0 0 200 40" fill="none">
+        <path d="M0 20H60M140 20H200" stroke="#d5b942" stroke-width="1"/>
+        <path d="M70 20C70 14 76 8 82 8C88 8 90 14 90 20C90 26 88 32 82 32C76 32 70 26 70 20Z" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <path d="M110 20C110 14 116 8 122 8C128 8 130 14 130 20C130 26 128 32 122 32C116 32 110 26 110 20Z" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <circle cx="100" cy="20" r="6" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <circle cx="100" cy="20" r="2" fill="#d5b942"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Приглашение на свадьбу</p>
+      <h1 class="hero-title">Адиль <span>&</span> Лейла</h1>
+      <p class="hero-date">24 марта 2026</p>
+      <p class="hero-location">Астана, Казахстан</p>
+    </div>
+    <a href="#countdown" class="hero-scroll">
+      <!-- <span>Листайте вниз</span> -->
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- Countdown Section -->
+  <section class="section countdown-section" id="countdown">
+    <div class="container">
+      <div class="section-header">
+        <div class="ornament-divider">
+          <svg width="120" height="30" viewBox="0 0 120 30" fill="none">
+            <path d="M0 15H35M85 15H120" stroke="#5B9279" stroke-width="1"/>
+            <path d="M45 15C45 10 50 5 55 5C60 5 65 10 65 15C65 20 60 25 55 25C50 25 45 20 45 15Z" stroke="#5B9279" stroke-width="1.5" fill="none"/>
+            <circle cx="60" cy="15" r="3" fill="#5B9279"/>
+          </svg>
+        </div>
+        <h2 class="section-title">До торжества осталось</h2>
+      </div>
+      <div class="countdown-grid" id="countdown-timer">
+        <div class="countdown-item">
+          <div class="countdown-number" id="days">000</div>
+          <div class="countdown-label">Дней</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="hours">00</div>
+          <div class="countdown-label">Часов</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="minutes">00</div>
+          <div class="countdown-label">Минут</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="seconds">00</div>
+          <div class="countdown-label">Секунд</div>
+        </div>
+      </div>
+      <div class="calendar-btn-wrapper">
+        <button class="btn btn-secondary" id="add-to-calendar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          Добавить в календарь
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details Section -->
+  <section class="section" id="details">
+    <div class="container">
+      <div class="section-header">
+        <div class="ornament-divider">
+          <svg width="120" height="30" viewBox="0 0 120 30" fill="none">
+            <path d="M0 15H35M85 15H120" stroke="#d5b942" stroke-width="1"/>
+            <path d="M45 15C45 10 50 5 55 5C60 5 65 10 65 15C65 20 60 25 55 25C50 25 45 20 45 15Z" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+            <circle cx="60" cy="15" r="3" fill="#d5b942"/>
+          </svg>
+        </div>
+        <h2 class="section-title">Детали торжества</h2>
+        <p class="section-subtitle">Мы будем рады видеть вас на нашем празднике</p>
+      </div>
+      <div class="details-grid">
+        <div class="detail-card">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="detail-title">Дата</h3>
+          <p class="detail-text"><strong>24 марта 2026</strong><br>Вторник</p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12,6 12,12 16,14"/>
+            </svg>
+          </div>
+          <h3 class="detail-title">Время</h3>
+          <p class="detail-text">Начало: <strong>16:00</strong></p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3 class="detail-title">Место</h3>
+          <p class="detail-text"><strong>Ресторан Бибигуль</strong><br>Мугалжар 15/1<br>Астана</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <!-- <section class="section timeline-section" id="program">
+    <div class="container">
+      <div class="section-header">
+        <div class="ornament-divider">
+          <svg width="120" height="30" viewBox="0 0 120 30" fill="none">
+            <path d="M0 15H35M85 15H120" stroke="#5B9279" stroke-width="1"/>
+            <path d="M45 15C45 10 50 5 55 5C60 5 65 10 65 15C65 20 60 25 55 25C50 25 45 20 45 15Z" stroke="#5B9279" stroke-width="1.5" fill="none"/>
+            <circle cx="60" cy="15" r="3" fill="#5B9279"/>
+          </svg>
+        </div>
+        <h2 class="section-title">Программа вечера</h2>
+        <p class="section-subtitle">Расписание нашего праздника</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-time">16:00</div>
+            <div class="timeline-title">Сбор гостей</div>
+            <div class="timeline-desc">Встреча гостей, приветственные напитки</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-time">17:00</div>
+            <div class="timeline-title">Церемония</div>
+            <div class="timeline-desc">Торжественная регистрация брака</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-time">18:00</div>
+            <div class="timeline-title">Банкет</div>
+            <div class="timeline-desc">Праздничный ужин и поздравления</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-time">20:00</div>
+            <div class="timeline-title">Первый танец</div>
+            <div class="timeline-desc">Танец молодожёнов</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-time">21:00</div>
+            <div class="timeline-title">Вечеринка</div>
+            <div class="timeline-desc">Танцы и развлечения до утра</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Location Section -->
+  <section class="section location-section" id="location">
+    <div class="container">
+      <div class="section-header">
+        <div class="ornament-divider">
+          <svg width="120" height="30" viewBox="0 0 120 30" fill="none">
+            <path d="M0 15H35M85 15H120" stroke="#d5b942" stroke-width="1"/>
+            <path d="M45 15C45 10 50 5 55 5C60 5 65 10 65 15C65 20 60 25 55 25C50 25 45 20 45 15Z" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+            <circle cx="60" cy="15" r="3" fill="#d5b942"/>
+          </svg>
+        </div>
+        <h2 class="section-title">Как добраться</h2>
+        <p class="section-subtitle">Место проведения торжества</p>
+      </div>
+      <div class="location-card">
+        <div class="location-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#5B9279" stroke-width="1.5">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h3 class="location-venue">Ресторан Бибигуль</h3>
+        <p class="location-address">Мугалжар 15/1<br>Астана, Казахстан</p>
+        <a href="https://go.2gis.com/jIRc6" target="_blank" rel="noopener noreferrer" class="location-link">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="4" fill="#5B9279"/>
+            <text x="12" y="16" text-anchor="middle" fill="white" font-size="10" font-weight="bold" font-family="Arial">2GIS</text>
+          </svg>
+          Открыть в 2ГИС
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Confirmation Section -->
+  <section class="section confirmation-section" id="confirmation">
+    <div class="container">
+      <div class="section-header">
+        <div class="ornament-divider">
+          <svg width="120" height="30" viewBox="0 0 120 30" fill="none">
+            <path d="M0 15H35M85 15H120" stroke="#5B9279" stroke-width="1"/>
+            <path d="M45 15C45 10 50 5 55 5C60 5 65 10 65 15C65 20 60 25 55 25C50 25 45 20 45 15Z" stroke="#5B9279" stroke-width="1.5" fill="none"/>
+            <circle cx="60" cy="15" r="3" fill="#5B9279"/>
+          </svg>
+        </div>
+        <h2 class="section-title">Подтвердите участие</h2>
+        <p class="section-subtitle">Пожалуйста, сообщите нам о вашем присутствии</p>
+      </div>
+      <div class="confirmation-card">
+        <form id="confirmation-form">
+          <div class="form-group">
+            <label class="form-label">Ваше имя <span class="required">*</span></label>
+            <input type="text" class="form-input" id="guest-name" placeholder="Введите ваше полное имя" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Вы придёте? <span class="required">*</span></label>
+            <div class="form-radio-group" id="attendance-group">
+              <label class="form-radio" data-value="yes">
+                <input type="radio" name="attendance" value="yes" required>
+                <span class="form-radio-check"></span>
+                <span class="form-radio-text">Да, приду</span>
+              </label>
+              <label class="form-radio" data-value="with-partner">
+                <input type="radio" name="attendance" value="with-partner">
+                <span class="form-radio-check"></span>
+                <span class="form-radio-text">Да, с партнёром</span>
+              </label>
+              <label class="form-radio" data-value="no">
+                <input type="radio" name="attendance" value="no">
+                <span class="form-radio-check"></span>
+                <span class="form-radio-text">К сожалению, не смогу</span>
+              </label>
+            </div>
+          </div>
+          <!-- <div class="form-group" id="guests-count-group">
+            <label class="form-label">Количество гостей</label>
+            <select class="form-select" id="guests-count">
+              <option value="1">1 гость</option>
+              <option value="2">2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+            </select>
+          </div> -->
+          <div class="form-group">
+            <label class="form-label">Комментарий</label>
+            <textarea class="form-textarea" id="comment" placeholder="Пожелания, диетические ограничения и т.д."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить ответ</button>
+        </form>
+        <p class="confirmation-deadline">Пожалуйста, подтвердите участие до <strong>14 марта 2026</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-ornament">
+      <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+        <circle cx="40" cy="40" r="35" stroke="#d5b942" stroke-width="1"/>
+        <circle cx="40" cy="40" r="25" stroke="#d5b942" stroke-width="1"/>
+        <path d="M40 5V15M40 65V75M5 40H15M65 40H75" stroke="#d5b942" stroke-width="1"/>
+        <path d="M15 15L22 22M58 58L65 65M15 65L22 58M58 22L65 15" stroke="#d5b942" stroke-width="1"/>
+        <circle cx="40" cy="40" r="8" stroke="#d5b942" stroke-width="1.5" fill="none"/>
+        <circle cx="40" cy="40" r="3" fill="#d5b942"/>
+      </svg>
+    </div>
+    <h2 class="footer-names">Адиль <span>&</span> Лейла</h2>
+    <p class="footer-date">24 марта 2026 • Астана</p>
+    <p class="footer-text">С любовью и благодарностью ждём вас на нашем празднике</p>
+  </footer>
+
+
+  <!-- Toast -->
+  <div class="toast" id="toast">Спасибо! Ваш ответ сохранён</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

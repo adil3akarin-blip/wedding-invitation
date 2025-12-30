@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 64 64" fill="none">
+  <!-- Outer ring -->
+  <circle cx="32" cy="32" r="28" stroke="#d5b942" stroke-width="3" />
+
+  <!-- Subtle inner ring -->
+  <circle cx="32" cy="32" r="22" stroke="#5B9279" stroke-width="2" opacity="0.55"/>
+
+  <!-- Koshkar-muiz (ram horn) ornament - left -->
+  <path
+    d="M30 16
+       C22 16, 18 22, 18 27
+       C18 33, 24 35, 24 40
+       C24 46, 18 48, 18 53
+       C18 56, 21 58, 24 58"
+    stroke="#d5b942" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+  />
+  <path
+    d="M30 20
+       C24 20, 22 24, 22 27
+       C22 32, 28 34, 28 40
+       C28 46, 22 48, 22 52"
+    stroke="#5B9279" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"
+  />
+
+  <!-- Koshkar-muiz (ram horn) ornament - right (mirror) -->
+  <path
+    d="M34 16
+       C42 16, 46 22, 46 27
+       C46 33, 40 35, 40 40
+       C40 46, 46 48, 46 53
+       C46 56, 43 58, 40 58"
+    stroke="#d5b942" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+  />
+  <path
+    d="M34 20
+       C40 20, 42 24, 42 27
+       C42 32, 36 34, 36 40
+       C36 46, 42 48, 42 52"
+    stroke="#5B9279" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"
+  />
+
+  <!-- Center shanyrak-like dot -->
+  <circle cx="32" cy="32" r="4.2" fill="#d5b942"/>
+  <circle cx="32" cy="32" r="2.2" fill="#FFFFFF"/>
+</svg>
