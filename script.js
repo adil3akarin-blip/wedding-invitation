@@ -117,7 +117,7 @@ form.addEventListener("submit", async function (e) {
 
   try {
     // Send to backend
-    const response = await fetch(`${API_BASE}/api/confirm`, {
+    const response = await fetch(`${API_BASE}/api/confirm.php`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(confirmData),
